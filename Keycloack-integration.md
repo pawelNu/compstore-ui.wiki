@@ -1,4 +1,4 @@
-Kroki do zintegrowania React z Keycloak w TypeScript:
+# Kroki do zintegrowania React z Keycloak w TypeScript:
 
 1. **Utwórz nową aplikację React z TypeScript:**
    Jeśli jeszcze nie masz utworzonej aplikacji React z TypeScript, możesz to zrobić za pomocą narzędzia Create React App z flagą `--template typescript`.
@@ -113,8 +113,3 @@ Kroki do zintegrowania React z Keycloak w TypeScript:
 
 7. **Dostosuj ustawienia Keycloak:**
    Skonfiguruj Keycloak zgodnie z wymaganiami Twojej aplikacji, na przykład dostosuj zakres dostępu, grupy, role itp.
-
-8. **Testuj i rozwijaj:**
-   Teraz Twoja aplikacja React z TypeScript jest zintegrowana z Keycloak do autentykacji. Możesz teraz przetestować ją, dostosować do swoich potrzeb i rozwijać dalej.
-
-Powyższy przewodnik pomaga zintegrować React z Keycloak w TypeScript. Pamiętaj, że Keycloak ma wiele zaawansowanych funkcji, więc możesz dostosować go do swoich potrzeb autentykacji i zarządzania tożsamościami w aplikacji.
